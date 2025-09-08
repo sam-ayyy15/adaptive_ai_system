@@ -285,7 +285,7 @@ class MetaEngine:
                 return "roc_auc_ovr_weighted"
             return "accuracy"
         else:
-            return "neg_mean_squared_error"
+            return "r2"
     
     def _evaluate_model(self, model: Any, X: np.ndarray, y: np.ndarray, 
                        problem_type: str) -> float:

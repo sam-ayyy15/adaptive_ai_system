@@ -2935,5 +2935,710 @@
         ]
       }
     }
+  },
+  {
+    "timestamp": "2025-08-15T22:04:58.283907",
+    "results": {
+      "models_tested": [
+        "random_forest",
+        "elastic_net",
+        "gradient_boosting",
+        "linear_regression"
+      ],
+      "best_model_name": "gradient_boosting",
+      "best_score": 0.030500320277708992,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 200
+      },
+      "training_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907945,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.85954379423526
+      },
+      "test_scores": {
+        "random_forest": 0.43294833790688114,
+        "elastic_net": 0.4945631613092707,
+        "gradient_boosting": 0.030500320277708992,
+        "linear_regression": 0.5296239685726127
+      },
+      "cross_val_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907945,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.85954379423526
+      },
+      "feature_importance": {
+        "V26": 0.6984593170448801,
+        "V1": 0.25180851921026876,
+        "V10": 0.022866809890719778,
+        "V5": 0.0144711732467671,
+        "V21": 0.007320264176020174,
+        "V16": 0.0013711148234733178,
+        "V4": 0.0011145335616550326,
+        "V27": 0.0003851888139033206,
+        "V19": 0.00037008588460365533,
+        "V3": 0.0003560778362375356,
+        "V15": 0.00030533074164210903,
+        "V14": 0.000279334973804134,
+        "Class": 0.00019198217769124813,
+        "V24": 0.0001726532269150812,
+        "V9": 0.00013462031311038453,
+        "V18": 0.00012699085959252805,
+        "V7": 0.00011748720355244107,
+        "V20": 7.307491835816164e-05,
+        "V11": 2.956878335079294e-05,
+        "V23": 2.330258538612379e-05
+      },
+      "analysis": {
+        "dataset_profile": {
+          "n_samples": 38,
+          "n_features": 30,
+          "problem_type": "regression",
+          "target_distribution": {
+            "mean": 21.92105263157895,
+            "std": 14.551644430055891,
+            "min": 0.0,
+            "max": 46.0
+          },
+          "feature_types": {
+            "numeric": 30,
+            "categorical": 0,
+            "numeric_features": [
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6",
+              "V7",
+              "V8",
+              "V9",
+              "V10",
+              "V11",
+              "V12",
+              "V13",
+              "V14",
+              "V15",
+              "V16",
+              "V17",
+              "V18",
+              "V19",
+              "V20",
+              "V21",
+              "V22",
+              "V23",
+              "V24",
+              "V25",
+              "V26",
+              "V27",
+              "V28",
+              "Amount",
+              "Class"
+            ],
+            "categorical_features": []
+          },
+          "sparsity": {
+            "missing_ratio": 0.0,
+            "zero_ratio": 0.016666666666666666
+          },
+          "complexity_metrics": {
+            "samples_per_feature": 1.2666666666666666,
+            "is_high_dimensional": true,
+            "is_small_dataset": true,
+            "is_wide_dataset": false
+          }
+        },
+        "model_recommendations": [
+          [
+            "random_forest",
+            0.8
+          ],
+          [
+            "elastic_net",
+            0.7999999999999999
+          ],
+          [
+            "gradient_boosting",
+            0.6
+          ],
+          [
+            "linear_regression",
+            0.6
+          ]
+        ],
+        "recommended_strategy": "exhaustive_grid_search",
+        "expected_challenges": [
+          "high_dimensionality",
+          "small_sample_size"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-16T10:24:13.836093",
+    "results": {
+      "models_tested": [
+        "random_forest",
+        "elastic_net",
+        "gradient_boosting",
+        "linear_regression"
+      ],
+      "best_model_name": "gradient_boosting",
+      "best_score": 0.030500320277708992,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 200
+      },
+      "training_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907945,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.85954379423526
+      },
+      "test_scores": {
+        "random_forest": 0.43294833790688103,
+        "elastic_net": 0.4945631613092707,
+        "gradient_boosting": 0.030500320277708992,
+        "linear_regression": 0.5296239685726127
+      },
+      "cross_val_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907945,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.85954379423526
+      },
+      "feature_importance": {
+        "V26": 0.6984593170448801,
+        "V1": 0.25180851921026876,
+        "V10": 0.022866809890719778,
+        "V5": 0.0144711732467671,
+        "V21": 0.007320264176020174,
+        "V16": 0.0013711148234733178,
+        "V4": 0.0011145335616550326,
+        "V27": 0.0003851888139033206,
+        "V19": 0.00037008588460365533,
+        "V3": 0.0003560778362375356,
+        "V15": 0.00030533074164210903,
+        "V14": 0.000279334973804134,
+        "Class": 0.00019198217769124813,
+        "V24": 0.0001726532269150812,
+        "V9": 0.00013462031311038453,
+        "V18": 0.00012699085959252805,
+        "V7": 0.00011748720355244107,
+        "V20": 7.307491835816164e-05,
+        "V11": 2.956878335079294e-05,
+        "V23": 2.330258538612379e-05
+      },
+      "analysis": {
+        "dataset_profile": {
+          "n_samples": 38,
+          "n_features": 30,
+          "problem_type": "regression",
+          "target_distribution": {
+            "mean": 21.92105263157895,
+            "std": 14.551644430055891,
+            "min": 0.0,
+            "max": 46.0
+          },
+          "feature_types": {
+            "numeric": 30,
+            "categorical": 0,
+            "numeric_features": [
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6",
+              "V7",
+              "V8",
+              "V9",
+              "V10",
+              "V11",
+              "V12",
+              "V13",
+              "V14",
+              "V15",
+              "V16",
+              "V17",
+              "V18",
+              "V19",
+              "V20",
+              "V21",
+              "V22",
+              "V23",
+              "V24",
+              "V25",
+              "V26",
+              "V27",
+              "V28",
+              "Amount",
+              "Class"
+            ],
+            "categorical_features": []
+          },
+          "sparsity": {
+            "missing_ratio": 0.0,
+            "zero_ratio": 0.016666666666666666
+          },
+          "complexity_metrics": {
+            "samples_per_feature": 1.2666666666666666,
+            "is_high_dimensional": true,
+            "is_small_dataset": true,
+            "is_wide_dataset": false
+          }
+        },
+        "model_recommendations": [
+          [
+            "random_forest",
+            0.8
+          ],
+          [
+            "elastic_net",
+            0.7999999999999999
+          ],
+          [
+            "gradient_boosting",
+            0.6
+          ],
+          [
+            "linear_regression",
+            0.6
+          ]
+        ],
+        "recommended_strategy": "exhaustive_grid_search",
+        "expected_challenges": [
+          "high_dimensionality",
+          "small_sample_size"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2025-08-16T11:07:06.355673",
+    "results": {
+      "models_tested": [
+        "random_forest",
+        "elastic_net",
+        "gradient_boosting",
+        "linear_regression"
+      ],
+      "best_model_name": "gradient_boosting",
+      "best_score": 0.030500320277708992,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 200
+      },
+      "training_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907945,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.85954379423526
+      },
+      "test_scores": {
+        "random_forest": 0.43294833790688103,
+        "elastic_net": 0.4945631613092707,
+        "gradient_boosting": 0.030500320277708992,
+        "linear_regression": 0.5296239685726127
+      },
+      "cross_val_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907945,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.85954379423526
+      },
+      "feature_importance": {
+        "V26": 0.6984593170448801,
+        "V1": 0.25180851921026876,
+        "V10": 0.022866809890719778,
+        "V5": 0.0144711732467671,
+        "V21": 0.007320264176020174,
+        "V16": 0.0013711148234733178,
+        "V4": 0.0011145335616550326,
+        "V27": 0.0003851888139033206,
+        "V19": 0.00037008588460365533,
+        "V3": 0.0003560778362375356,
+        "V15": 0.00030533074164210903,
+        "V14": 0.000279334973804134,
+        "Class": 0.00019198217769124813,
+        "V24": 0.0001726532269150812,
+        "V9": 0.00013462031311038453,
+        "V18": 0.00012699085959252805,
+        "V7": 0.00011748720355244107,
+        "V20": 7.307491835816164e-05,
+        "V11": 2.956878335079294e-05,
+        "V23": 2.330258538612379e-05
+      },
+      "analysis": {
+        "dataset_profile": {
+          "n_samples": 38,
+          "n_features": 30,
+          "problem_type": "regression",
+          "target_distribution": {
+            "mean": 21.92105263157895,
+            "std": 14.551644430055891,
+            "min": 0.0,
+            "max": 46.0
+          },
+          "feature_types": {
+            "numeric": 30,
+            "categorical": 0,
+            "numeric_features": [
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6",
+              "V7",
+              "V8",
+              "V9",
+              "V10",
+              "V11",
+              "V12",
+              "V13",
+              "V14",
+              "V15",
+              "V16",
+              "V17",
+              "V18",
+              "V19",
+              "V20",
+              "V21",
+              "V22",
+              "V23",
+              "V24",
+              "V25",
+              "V26",
+              "V27",
+              "V28",
+              "Amount",
+              "Class"
+            ],
+            "categorical_features": []
+          },
+          "sparsity": {
+            "missing_ratio": 0.0,
+            "zero_ratio": 0.016666666666666666
+          },
+          "complexity_metrics": {
+            "samples_per_feature": 1.2666666666666666,
+            "is_high_dimensional": true,
+            "is_small_dataset": true,
+            "is_wide_dataset": false
+          }
+        },
+        "model_recommendations": [
+          [
+            "random_forest",
+            0.8
+          ],
+          [
+            "elastic_net",
+            0.7999999999999999
+          ],
+          [
+            "gradient_boosting",
+            0.6
+          ],
+          [
+            "linear_regression",
+            0.6
+          ]
+        ],
+        "recommended_strategy": "exhaustive_grid_search",
+        "expected_challenges": [
+          "high_dimensionality",
+          "small_sample_size"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2025-09-08T11:39:26.656396",
+    "results": {
+      "models_tested": [
+        "random_forest",
+        "elastic_net",
+        "gradient_boosting",
+        "linear_regression"
+      ],
+      "best_model_name": "gradient_boosting",
+      "best_score": 0.030500320277708992,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 200
+      },
+      "training_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907948,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.8595437942354
+      },
+      "test_scores": {
+        "random_forest": 0.43294833790688103,
+        "elastic_net": 0.4945631613092708,
+        "gradient_boosting": 0.030500320277708992,
+        "linear_regression": 0.5296239685726132
+      },
+      "cross_val_scores": {
+        "random_forest": -122.70073157061172,
+        "elastic_net": -123.39444474907948,
+        "gradient_boosting": -139.07803651577373,
+        "linear_regression": -158.8595437942354
+      },
+      "feature_importance": {
+        "V26": 0.6984593170448801,
+        "V1": 0.25180851921026876,
+        "V10": 0.022866809890719778,
+        "V5": 0.0144711732467671,
+        "V21": 0.007320264176020174,
+        "V16": 0.0013711148234733178,
+        "V4": 0.0011145335616550326,
+        "V27": 0.0003851888139033206,
+        "V19": 0.00037008588460365533,
+        "V3": 0.0003560778362375356,
+        "V15": 0.00030533074164210903,
+        "V14": 0.000279334973804134,
+        "Class": 0.00019198217769124813,
+        "V24": 0.0001726532269150812,
+        "V9": 0.00013462031311038453,
+        "V18": 0.00012699085959252805,
+        "V7": 0.00011748720355244107,
+        "V20": 7.307491835816164e-05,
+        "V11": 2.956878335079294e-05,
+        "V23": 2.330258538612379e-05
+      },
+      "analysis": {
+        "dataset_profile": {
+          "n_samples": 38,
+          "n_features": 30,
+          "problem_type": "regression",
+          "target_distribution": {
+            "mean": 21.92105263157895,
+            "std": 14.551644430055893,
+            "min": 0.0,
+            "max": 46.0
+          },
+          "feature_types": {
+            "numeric": 30,
+            "categorical": 0,
+            "numeric_features": [
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6",
+              "V7",
+              "V8",
+              "V9",
+              "V10",
+              "V11",
+              "V12",
+              "V13",
+              "V14",
+              "V15",
+              "V16",
+              "V17",
+              "V18",
+              "V19",
+              "V20",
+              "V21",
+              "V22",
+              "V23",
+              "V24",
+              "V25",
+              "V26",
+              "V27",
+              "V28",
+              "Amount",
+              "Class"
+            ],
+            "categorical_features": []
+          },
+          "sparsity": {
+            "missing_ratio": 0.0,
+            "zero_ratio": 0.016666666666666666
+          },
+          "complexity_metrics": {
+            "samples_per_feature": 1.2666666666666666,
+            "is_high_dimensional": true,
+            "is_small_dataset": true,
+            "is_wide_dataset": false
+          }
+        },
+        "model_recommendations": [
+          [
+            "random_forest",
+            0.8
+          ],
+          [
+            "elastic_net",
+            0.7999999999999999
+          ],
+          [
+            "gradient_boosting",
+            0.6
+          ],
+          [
+            "linear_regression",
+            0.6
+          ]
+        ],
+        "recommended_strategy": "exhaustive_grid_search",
+        "expected_challenges": [
+          "high_dimensionality",
+          "small_sample_size"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2025-09-08T16:20:18.187787",
+    "results": {
+      "models_tested": [
+        "random_forest",
+        "elastic_net",
+        "gradient_boosting",
+        "linear_regression"
+      ],
+      "best_model_name": "gradient_boosting",
+      "best_score": 0.03050032013838022,
+      "best_params": {
+        "learning_rate": 0.2,
+        "max_depth": 3,
+        "n_estimators": 100
+      },
+      "training_scores": {
+        "random_forest": 0.32645970724044626,
+        "elastic_net": 0.34356340169027927,
+        "gradient_boosting": 0.23962508344789413,
+        "linear_regression": 0.1378508001238858
+      },
+      "test_scores": {
+        "random_forest": 0.40538201076179536,
+        "elastic_net": 0.4945631613092708,
+        "gradient_boosting": 0.03050032013838022,
+        "linear_regression": 0.5296239685726132
+      },
+      "cross_val_scores": {
+        "random_forest": 0.32645970724044626,
+        "elastic_net": 0.34356340169027927,
+        "gradient_boosting": 0.23962508344789413,
+        "linear_regression": 0.1378508001238858
+      },
+      "feature_importance": {
+        "V26": 0.6984593170448803,
+        "V1": 0.25180851921026876,
+        "V10": 0.022866809890719795,
+        "V5": 0.014471173246767178,
+        "V21": 0.007320264176020027,
+        "V16": 0.001371114823473257,
+        "V4": 0.0011145335616550938,
+        "V27": 0.00038518881390324456,
+        "V19": 0.0003700858846036402,
+        "V3": 0.0003560778362375509,
+        "V15": 0.00030533074164218514,
+        "V14": 0.0002793349738041036,
+        "Class": 0.00019198217769127862,
+        "V24": 0.00017265322691505078,
+        "V9": 0.00013462031311033885,
+        "V18": 0.00012699085959249763,
+        "V7": 0.00011748720355251722,
+        "V20": 7.307491835816166e-05,
+        "V11": 2.9568783350762494e-05,
+        "V23": 2.330258538613902e-05
+      },
+      "analysis": {
+        "dataset_profile": {
+          "n_samples": 38,
+          "n_features": 30,
+          "problem_type": "regression",
+          "target_distribution": {
+            "mean": 21.92105263157895,
+            "std": 14.551644430055893,
+            "min": 0.0,
+            "max": 46.0
+          },
+          "feature_types": {
+            "numeric": 30,
+            "categorical": 0,
+            "numeric_features": [
+              "V1",
+              "V2",
+              "V3",
+              "V4",
+              "V5",
+              "V6",
+              "V7",
+              "V8",
+              "V9",
+              "V10",
+              "V11",
+              "V12",
+              "V13",
+              "V14",
+              "V15",
+              "V16",
+              "V17",
+              "V18",
+              "V19",
+              "V20",
+              "V21",
+              "V22",
+              "V23",
+              "V24",
+              "V25",
+              "V26",
+              "V27",
+              "V28",
+              "Amount",
+              "Class"
+            ],
+            "categorical_features": []
+          },
+          "sparsity": {
+            "missing_ratio": 0.0,
+            "zero_ratio": 0.016666666666666666
+          },
+          "complexity_metrics": {
+            "samples_per_feature": 1.2666666666666666,
+            "is_high_dimensional": true,
+            "is_small_dataset": true,
+            "is_wide_dataset": false
+          }
+        },
+        "model_recommendations": [
+          [
+            "random_forest",
+            0.8
+          ],
+          [
+            "elastic_net",
+            0.7999999999999999
+          ],
+          [
+            "gradient_boosting",
+            0.6
+          ],
+          [
+            "linear_regression",
+            0.6
+          ]
+        ],
+        "recommended_strategy": "exhaustive_grid_search",
+        "expected_challenges": [
+          "high_dimensionality",
+          "small_sample_size"
+        ]
+      }
+    }
   }
 ]
