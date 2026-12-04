@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --surface-1: #ffffff;
+  --page: #f6f7f9;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.1);
+  /* categorical slots — fixed order, one per algorithm (validated: scripts/validate_palette.js) */
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --series-4: #f2a600;
+  --series-5: #ee7fac;
+  /* status palette — reserved, always paired with icon + label */
+  --good: #0aac23;
+  --warning: #fbb315;
+  --serious: #f18a59;
+  --critical: #dc3c3d;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.btn {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 8px;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.btn:hover { background: #f1f3f5; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: #1b64be; color: #fff; border-color: #1b64be; }
+.btn-primary:hover { background: #1757ac; }
+
+table.data { width: 100%; border-collapse: collapse; font-size: 0.8125rem; }
+table.data th {
+  text-align: left; font-weight: 600; color: var(--text-secondary);
+  border-bottom: 1px solid var(--axis); padding: 0.45rem 0.6rem; white-space: nowrap;
+}
+table.data td { border-bottom: 1px solid var(--grid); padding: 0.4rem 0.6rem; }
+table.data tr:hover td { background: #fafbfc; }
+
+@keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(37,125,224,.45); } 100% { box-shadow: 0 0 0 8px rgba(37,125,224,0); } }
+.pulse { animation: pulse-ring 1.4s ease-out infinite; }
+
+@media print {
+  body { background: #fff; }
+  .card { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

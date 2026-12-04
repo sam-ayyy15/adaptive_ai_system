@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Pipeline: collect, clean, profile, compete, pick, score risk, remember; results feed back into profiling">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1023"/><stop offset="1" stop-color="#1b1547"/></linearGradient><clipPath id="card"><rect width="1200" height="250" rx="20"/></clipPath></defs>
+  <g clip-path="url(#card)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <rect width="1200" height="250" fill="url(#bg)"/>
+    <text x="30" y="38" font-size="14" font-weight="700" letter-spacing="3" fill="#93c5fd">THE PIPELINE (PAPER FIG. 2), IN 7 STEPS</text>
+    <g stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="0.9s" repeatCount="indefinite"/><line x1="174.0" y1="106.0" x2="192.7" y2="106.0"/><line x1="340.7" y1="106.0" x2="359.3" y2="106.0"/><line x1="507.3" y1="106.0" x2="526.0" y2="106.0"/><line x1="674.0" y1="106.0" x2="692.7" y2="106.0"/><line x1="840.7" y1="106.0" x2="859.3" y2="106.0"/><line x1="1007.3" y1="106.0" x2="1026.0" y2="106.0"/></g>
+    <path d="M1100.0,156 C1100.0,222 433.3,222 433.3,156" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="0;24" dur="0.9s" repeatCount="indefinite"/></path>
+    <polygon points="427.3,166 439.3,166 433.3,156" fill="#a78bfa"/>
+    <text x="766.7" y="218" text-anchor="middle" font-size="13.5" fill="#c4b5fd">every run is remembered → better model suggestions next time</text>
+    
+    <g>
+      <rect x="30.0" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.000;0.020;0.143;0.163;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.000;0.020;0.143;0.163;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="54.0" cy="86" r="13" fill="#4f46e5"/>
+      <text x="54.0" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+      <text x="74.0" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Collect</text>
+      <text x="46.0" y="126" font-size="13" fill="#94a3b8">live public data</text>
+    </g>
+    <g>
+      <rect x="196.7" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.143;0.163;0.286;0.306;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.143;0.163;0.286;0.306;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="220.7" cy="86" r="13" fill="#4f46e5"/>
+      <text x="220.7" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+      <text x="240.7" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Clean</text>
+      <text x="212.7" y="126" font-size="13" fill="#94a3b8">fill gaps · scale</text>
+    </g>
+    <g>
+      <rect x="363.3" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.286;0.306;0.429;0.449;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.286;0.306;0.429;0.449;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="387.3" cy="86" r="13" fill="#4f46e5"/>
+      <text x="387.3" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
+      <text x="407.3" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Profile</text>
+      <text x="379.3" y="126" font-size="13" fill="#94a3b8">24 data traits</text>
+    </g>
+    <g>
+      <rect x="530.0" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.429;0.449;0.571;0.591;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.429;0.449;0.571;0.591;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="554.0" cy="86" r="13" fill="#4f46e5"/>
+      <text x="554.0" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4</text>
+      <text x="574.0" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Compete</text>
+      <text x="546.0" y="126" font-size="13" fill="#94a3b8">5 models · tuning</text>
+    </g>
+    <g>
+      <rect x="696.7" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.571;0.591;0.714;0.734;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.571;0.591;0.714;0.734;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="720.7" cy="86" r="13" fill="#4f46e5"/>
+      <text x="720.7" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">5</text>
+      <text x="740.7" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Pick</text>
+      <text x="712.7" y="126" font-size="13" fill="#94a3b8">best on unseen data</text>
+    </g>
+    <g>
+      <rect x="863.3" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.714;0.734;0.857;0.877;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.714;0.734;0.857;0.877;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="887.3" cy="86" r="13" fill="#4f46e5"/>
+      <text x="887.3" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">6</text>
+      <text x="907.3" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Score risk</text>
+      <text x="879.3" y="126" font-size="13" fill="#94a3b8">Low → Critical</text>
+    </g>
+    <g>
+      <rect x="1030.0" y="60" width="140" height="92" rx="16" fill="#111936" stroke="#334155" stroke-width="2">
+        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#22d3ee;#334155;#334155" keyTimes="0;0.857;0.877;.98;.99;1" dur="9.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="#111936;#111936;#132a4a;#132a4a;#111936;#111936" keyTimes="0;0.857;0.877;.98;.99;1" dur="9.8s" repeatCount="indefinite"/></rect>
+      <circle cx="1054.0" cy="86" r="13" fill="#4f46e5"/>
+      <text x="1054.0" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">7</text>
+      <text x="1074.0" y="92" font-size="17" font-weight="700" fill="#e2e8f0">Remember</text>
+      <text x="1046.0" y="126" font-size="13" fill="#94a3b8">versions · drift</text>
+    </g>
+  </g>
+</svg>
